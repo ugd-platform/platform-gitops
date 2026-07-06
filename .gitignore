@@ -1,0 +1,7 @@
+# Common ignores
+.DS_Store
+*.log
+.idea/
+.vscode/
+secrets/
+*.enc.yaml

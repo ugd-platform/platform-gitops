@@ -1,0 +1,12 @@
+repository: platform-gitops
+owner: ugd-platform/platform-team
+maintainers:
+- '@ugd-platform/platform-team'
+tier: Tier 0
+criticality: Critical
+dependencies:
+- platform-infra
+- helm-library
+consumers:
+- Application Repositories
+status: active
